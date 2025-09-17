@@ -1,0 +1,63 @@
+{
+  "name": "webapp-desktop",
+  "version": "1.0.0",
+  "description": "Web Application Desktop Wrapper for macOS",
+  "main": "src/main.js",
+  "homepage": ".",
+  "author": "Thiago Cavallini",
+  "repository": "https://github.com/tdrcavallini/electron-web-app-desktop.git",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --dev",
+    "build": "electron-builder",
+    "build:mac": "electron-builder --mac",
+    "dist": "electron-builder --publish=never",
+    "pack": "electron-builder --dir",
+    "postinstall": "electron-builder install-app-deps",
+    "test": "./scripts/test.sh",
+    "clean": "rm -rf dist node_modules",
+    "setup": "npm install && npm run test"
+  },
+  "keywords": [
+    "electron",
+    "webapp",
+    "desktop",
+    "macos"
+  ],
+  "devDependencies": {
+    "electron": "^27.0.0",
+    "electron-builder": "^24.6.4"
+  },
+  "dependencies": {
+    "electron-store": "^8.1.0"
+  },
+  "build": {
+    "appId": "com.webapp.desktop",
+    "productName": "Web App Desktop",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "src/**/*",
+      "config.json",
+      "node_modules/**/*"
+    ],
+    "mac": {
+      "category": "public.app-category.productivity",
+      "target": [
+        {
+          "target": "dmg",
+          "arch": [
+            "x64",
+            "arm64"
+          ]
+        }
+      ]
+    },
+    "dmg": {
+      "title": "Web App Desktop"
+    }
+  },
+  "packageManager": "pnpm@8.0.0"
+}

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4F46E5;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#7C3AED;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background circle -->
+  <circle cx="256" cy="256" r="240" fill="url(#grad1)" stroke="#1F2937" stroke-width="8"/>
+  
+  <!-- Chat bubble 1 -->
+  <rect x="120" y="180" width="180" height="80" rx="20" fill="white" opacity="0.9"/>
+  <circle cx="150" cy="220" r="8" fill="#4F46E5"/>
+  <circle cx="180" cy="220" r="8" fill="#4F46E5"/>
+  <circle cx="210" cy="220" r="8" fill="#4F46E5"/>
+  
+  <!-- Chat bubble 2 -->
+  <rect x="200" y="280" width="180" height="80" rx="20" fill="white" opacity="0.8"/>
+  <rect x="220" y="300" width="60" height="8" rx="4" fill="#7C3AED"/>
+  <rect x="220" y="320" width="80" height="8" rx="4" fill="#7C3AED"/>
+  <rect x="220" y="340" width="40" height="8" rx="4" fill="#7C3AED"/>
+  
+  <!-- AI/Bot indicator -->
+  <circle cx="380" cy="200" r="25" fill="#10B981"/>
+  <circle cx="380" cy="200" r="15" fill="white"/>
+  <rect x="375" y="195" width="10" height="10" rx="2" fill="#10B981"/>
+</svg>

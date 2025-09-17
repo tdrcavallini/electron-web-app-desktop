@@ -1,0 +1,13 @@
+{
+  "url": "http://localhost:3080",
+  "windowOptions": {
+    "width": 1200,
+    "height": 800,
+    "minWidth": 800,
+    "minHeight": 600
+  },
+  "app": {
+    "name": "Web App Desktop",
+    "version": "1.0.0"
+  }
+}
